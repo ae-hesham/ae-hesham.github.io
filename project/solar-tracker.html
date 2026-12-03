@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dual-Axis Solar Tracker: Electronics Development by Abdelrahman Hesham</title>
+<meta name="description" content="Simulink model of a solar tracker with battery charging, plus the 2-layer PCB for the same power chain.">
+<meta name="author" content="Abdelrahman Hesham">
+<link rel="canonical" href="https://ae-hesham.github.io/project/solar-tracker.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Abdelrahman Hesham">
+<meta property="og:title" content="Dual-Axis Solar Tracker: Electronics Development by Abdelrahman Hesham">
+<meta property="og:description" content="Simulink model of a solar tracker with battery charging, plus the 2-layer PCB for the same power chain.">
+<meta property="og:url" content="https://ae-hesham.github.io/project/solar-tracker.html">
+<meta property="og:image" content="https://ae-hesham.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dual-Axis Solar Tracker: Electronics Development by Abdelrahman Hesham">
+<meta name="twitter:description" content="Simulink model of a solar tracker with battery charging, plus the 2-layer PCB for the same power chain.">
+<meta name="twitter:image" content="https://ae-hesham.github.io/share.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#efe9e0">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<script>(function(){try{var l=localStorage.getItem("portfolio-lang");if(l==="ar"){var r=document.documentElement;r.lang="ar";r.dir="rtl"}}catch(e){}})()</script>
+<link rel="preload" href="../assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/system.css">
+<link rel="stylesheet" href="../assets/ui/cards.css">
+<link rel="stylesheet" href="../assets/motion/motion.css">
+<link rel="stylesheet" href="../assets/layout/layout.css">
+<link rel="stylesheet" href="../assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #efe9e0; --p-surface: #e2d9cb; --p-ink: #22261f; --p-muted: #5a5c53;
+  --p-accent: #2e5b44; --p-accent-ink: #ffffff; --p-action: #2e5b44; --p-action-ink: #ffffff;
+  --p-inv-bg: #22261f; --p-inv-surface: #2e322a; --p-inv-ink: #efe9e0; --p-inv-muted: #a19e96;
+  --p-inv-accent: #efe9e0; --p-inv-accent-ink: #22261f; --p-inv-action: #efe9e0; --p-inv-action-ink: #22261f;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+html[lang="ar"] { --font-display: "IBM Plex Sans Arabic", "Schibsted Grotesk", system-ui, sans-serif; --font-text: "IBM Plex Sans Arabic", "Schibsted Grotesk", system-ui, sans-serif; --display-tracking: 0; --display-tracking-xl: 0; }
+</style>
+<link rel="stylesheet" href="../assets/site.css">
+<script>window.SITE_ENDPOINT="https://script.google.com/macros/s/AKfycby92fe1iua-q5WnoMoZVNe0Qsx8vLE1pk0U_8GSybVnPU0-OKTqqn0dJ-g63lre5BgW/exec";window.SITE_EMAIL="eng.ae.hesham@gmail.com"</script>
+<script src="../assets/ui-ar.js"></script>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+
+</head>
+<body class="inner">
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top" data-ar="انتقل إلى المحتوى">Skip to content</a>
+    <a class="nav__logo" href="../index.html"><img class="logo-mark" src="../favicon.svg" alt="" width="28" height="28"><span data-ar="عبدالرحمن هشام">Abdelrahman Hesham</span></a>
+    <nav class="nav__links" aria-label="Main" aria-label="Main" data-ar-aria-label="القائمة الرئيسية">
+      <div class="nav__item"><a class="nav__link" href="../index.html#about" data-ar="نبذة">About</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="../index.html#projects"><span data-ar="الأعمال">Projects</span> <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3"><p class="t-label" data-ar="أعمال مختارة.">Selected works</p><a href="../project/psk-gate-system.html"><b data-ar="نظام بوابة PSK">PSK Gate System</b><span data-ar="حلول إلكترونية متكاملة">Complete Electronics Solutions</span></a><a href="../project/solar-tracker.html"><b data-ar="متتبّع شمسي ثنائي المحور">Dual-Axis Solar Tracker</b><span data-ar="تطوير الإلكترونيات">Electronics Development</span></a><a href="../project/fan-pcb.html"><b data-ar="لوحة مروحة تيار مستمر بتحكّم حراري">Temperature-Controlled DC Fan Board</b><span data-ar="تصميم الدوائر المطبوعة">PCB Design</span></a><a href="../project/core-328pb.html"><b data-ar="وحدة المتحكّم CORE-328PB">CORE-328PB Microcontroller Module</b><span data-ar="تصميم الدوائر المطبوعة">PCB Design</span></a></div>
+            <div class="menu-col span-3"><p class="t-label">&nbsp;</p><a href="../project/power-supply-7-output.html"><b data-ar="مصدر تغذية بسبعة مخارج">7-Output Power Supply</b><span data-ar="تصميم الدوائر المطبوعة">PCB Design</span></a><a href="../project/h-bridge-driver.html"><b data-ar="مشغّل جسر H لمحرّكين">Dual-Motor H-Bridge Driver</b><span data-ar="تصميم الدوائر المطبوعة">PCB Design</span></a><a href="../project/exoskeleton.html"><b data-ar="هيكل خارجي مساعد للأطراف السفلية">Assistive Lower-Limb Exoskeleton</b><span data-ar="حلول إلكترونية متكاملة">Complete Electronics Solutions</span></a></div>
+            <a class="menu-card span-3 start-10" href="../project/solar-tracker.html">
+              <div class="panel"><img class="frame__img" src="../images/projects/solar-pcb-3d.webp" alt="3D render of the dual-axis solar tracker PCB" loading="lazy"></div>
+              <span class="t-card" data-ar="متتبّع شمسي ثنائي المحور">Dual-Axis Solar Tracker</span>
+              <span class="t-small muted" data-ar="تطوير الإلكترونيات">Electronics Development</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="../index.html#process" data-ar="منهجية العمل">Process</a></div>
+      <div class="nav__item"><a class="nav__link" href="../index.html#services" data-ar="الخدمات">Services</a></div>
+      <div class="nav__item"><a class="nav__link" href="../index.html#experience" data-ar="الخبرات">Experience</a></div>
+    </nav>
+    <div class="nav__actions">
+      <button class="nav__link lang-toggle" id="lang-toggle" type="button" lang="ar" aria-label="Switch language to Arabic">عربي</button>
+      <a class="btn btn--primary" href="../contact.html">Start a project</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu" aria-label="Menu" data-ar-aria-label="القائمة"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+<main id="top" class="inner-main">
+  <div class="wrap detail">
+    <a class="back link" href="../index.html#projects" data-ar="كل الأعمال">All projects</a>
+    <header class="detail-head grid grid--top">
+      <div class="span-7">
+        <p class="t-label muted"><span data-ar="تطوير الإلكترونيات">Electronics Development</span> / <span data-ar="تصميم الدوائر المطبوعة">PCB Design</span></p>
+        <h1 data-ar="متتبّع شمسي ثنائي المحور">Dual-Axis Solar Tracker</h1>
+        <p class="t-lead" data-ar="نموذج Simulink لمتتبّع شمسي مع شحن البطارية، إضافةً إلى لوحة مطبوعة من طبقتين لسلسلة القدرة نفسها.">Simulink model of a solar tracker with battery charging, plus the 2-layer PCB for the same power chain.</p>
+        <p class="status-line"><b data-ar="الحالة">Status</b> <span data-ar="مرحلة المحاكاة (نموذج داخل الحلقة). لم يُتحقق من الهاردوير بعد.">Simulation stage (model-in-the-loop). Hardware not yet validated.</span></p>
+      </div>
+    </header>
+    <div class="frame frame--photo detail-hero"><img class="frame__img" src="../images/projects/solar-pcb-3d.webp" alt="3D render of the dual-axis solar tracker PCB" fetchpriority="high"></div>
+    <div class="detail-body">
+      <div class="detail-sec grid grid--top" aria-labelledby="sec-overview"><h2 class="span-4" id="sec-overview" data-ar="نظرة عامة">Project overview</h2><div class="span-8"><p class="measure" data-ar="دراسة تصميم قائم على النماذج لمتتبّع شمسي ثنائي المحور صغير مع شحن بطارية ليثيوم أيون. النظام المرجعي يضم لوحة PV بقدرة 6 واط، وخلية ليثيوم أيون واحدة بسعة 3 أمبير ساعة، وحملًا بجهد 5 فولت. كما صمّم اللوحة المطبوعة من طبقتين لسلسلة القدرة نفسها.">A model-based design study of a small dual-axis solar tracker with Li-ion battery charging. The reference system has a 6 W PV panel, a single 3 Ah Li-ion cell and a 5 V load. He also designed the 2-layer PCB for the same power chain.</p></div></div>
+      <div class="detail-sec grid grid--top" aria-labelledby="sec-objectives"><h2 class="span-4" id="sec-objectives" data-ar="أهداف المشروع">Project objectives</h2><div class="span-8"><ul class="bullets bullets--lg"><li data-ar="نمذجة سلسلة القدرة كاملة: اللوحة الشمسية، والشاحن، والحماية، ومرحلة الرفع.">Model the full power chain: PV panel, charger, protection and boost stage.</li><li data-ar="إضافة التحكم في الموضع ليتبع اللوح الشمس.">Add position control so the panel follows the sun.</li><li data-ar="تصميم اللوحة المطبوعة حول السلسلة نفسها مع إمكانية المراقبة.">Design the PCB around the same chain, with monitoring.</li></ul></div></div>
+      
+      
+      
+      <div class="detail-sec grid grid--top" aria-labelledby="sec-architecture"><h2 class="span-4" id="sec-architecture" data-ar="معمارية الهاردوير">Hardware architecture</h2><div class="span-8"><p class="measure" data-ar="تغذّي هندسة الشمس والإشعاع نموذج PV بالصمام الواحد (نحو 4.8 واط ذروة عند الظهيرة). وتمر سلسلة القدرة عبر شاحن CN3791 وحماية الليثيوم أيون ومقدّر لحالة الشحن (SOC) ومرحلة رفع إلى 5 فولت. ويكمل التحكم في الموضع وقياس INA219 حلقة التحكم.">Solar geometry and irradiance feed a single-diode PV model (about 4.8 W peak at solar noon). The power chain runs through a CN3791 charger, Li-ion protection, an SOC estimator and a boost stage to 5 V. Position control and INA219 sensing close the loop.</p></div></div>
+      <div class="detail-sec grid grid--top" aria-labelledby="sec-circuit"><h2 class="span-4" id="sec-circuit" data-ar="تصميم الدائرة">Circuit design</h2><div class="span-8"><p class="measure" data-ar="شاحن CN3791، وحماية البطارية DW01A مع ترانزستور FS8205A، ومحوّل رفع MT3608 إلى 5 فولت، ورقاقة INA219 للمراقبة.">CN3791 charger, DW01A battery protection with an FS8205A MOSFET, MT3608 boost converter to 5 V, and an INA219 for monitoring.</p></div></div>
+      <div class="detail-sec grid grid--top" aria-labelledby="sec-pcb"><h2 class="span-4" id="sec-pcb" data-ar="تصميم الدوائر المطبوعة">PCB design</h2><div class="span-8"><p class="measure" data-ar="لوحة مطبوعة من طبقتين بمتحكّم ATmega328P.">A 2-layer PCB with an ATmega328P as the controller.</p></div></div>
+      <div class="detail-sec grid grid--top" aria-labelledby="sec-components"><h2 class="span-4" id="sec-components" data-ar="المكوّنات المستخدمة">Components used</h2><div class="span-8"><ul class="bullets bullets--lg"><li data-ar="متحكّم الشحن CN3791">CN3791 charge controller</li><li data-ar="حماية DW01A مع FS8205A">DW01A protection with FS8205A</li><li data-ar="محوّل الرفع MT3608">MT3608 boost converter</li><li data-ar="مراقب التيار والجهد INA219">INA219 current and voltage monitor</li><li data-ar="المتحكّم الدقيق ATmega328P">ATmega328P microcontroller</li></ul></div></div>
+      
+      <div class="detail-sec grid grid--top" aria-labelledby="sec-testing"><h2 class="span-4" id="sec-testing" data-ar="الاختبار والتحقق">Testing and validation</h2><div class="span-8"><p class="measure" data-ar="جرى التحقق في المحاكاة عند مرحلة النموذج داخل الحلقة. والمخطط له لاحقًا: عدم مثالية الحسّاسات، ومتتبّع Stateflow بخوارزمية الاضطراب والمراقبة، ومقارنة لمدة 12 ساعة مع لوح ثابت، وتوليد أكواد PIL/HIL.">Verified in simulation at the model-in-the-loop stage. Planned next: sensor non-idealities, a Stateflow perturb-and-observe tracker, a 12-hour comparison against a fixed panel, and PIL/HIL code generation.</p></div></div>
+      <div class="detail-sec grid grid--top" aria-labelledby="sec-results"><h2 class="span-4" id="sec-results" data-ar="النتائج النهائية">Final results</h2><div class="span-8"><p class="measure" data-ar="نموذج Simulink يعمل لسلسلة القدرة والتحكم في التتبّع، وتصميم لوحة مطبوعة مكتمل. لم يُجرَ التحقق على الهاردوير بعد.">A working Simulink model of the power chain and tracking control, and a completed PCB design. Hardware validation has not been done yet.</p></div></div>
+      <div class="detail-sec grid grid--top" aria-labelledby="sec-tools"><h2 class="span-4" id="sec-tools" data-ar="التقنيات والأدوات">Technologies and tools</h2><div class="span-8"><ul class="bullets bullets--lg"><li>MATLAB / Simulink</li><li>Altium Designer</li></ul></div></div>
+    </div>
+    <div class="detail-block"><h2 data-ar="صور المشروع">Project images</h2><div class="grid grid--top gallery"><a class="tile" href="../images/projects/solar-simulink.webp" target="_blank" rel="noopener" aria-label="Open image: Top-level Simulink block diagram of the solar tracker system" data-ar-aria-label="فتح الصورة: مخطط Simulink الأعلى مستوى لنظام المتتبّع الشمسي"><div class="tile__media tile__media--contain"><img src="../images/projects/solar-simulink.webp" alt="Top-level Simulink block diagram of the solar tracker system" data-ar-alt="مخطط Simulink الأعلى مستوى لنظام المتتبّع الشمسي" loading="lazy"></div></a><a class="tile" href="../images/projects/solar-pcb-3d.webp" target="_blank" rel="noopener" aria-label="Open image: 3D render of the solar tracker PCB" data-ar-aria-label="فتح الصورة: تصيير ثلاثي الأبعاد للوحة المتتبّع الشمسي المطبوعة"><div class="tile__media tile__media--contain"><img src="../images/projects/solar-pcb-3d.webp" alt="3D render of the solar tracker PCB" data-ar-alt="تصيير ثلاثي الأبعاد للوحة المتتبّع الشمسي المطبوعة" loading="lazy"></div></a><a class="tile" href="../images/projects/solar-pcb-layout.webp" target="_blank" rel="noopener" aria-label="Open image: PCB layout of the solar tracker board" data-ar-aria-label="فتح الصورة: تصميم اللوحة المطبوعة للمتتبّع الشمسي"><div class="tile__media tile__media--contain"><img src="../images/projects/solar-pcb-layout.webp" alt="PCB layout of the solar tracker board" data-ar-alt="تصميم اللوحة المطبوعة للمتتبّع الشمسي" loading="lazy"></div></a></div></div>
+    <div class="btn-row detail-links"><a class="btn btn--secondary" href="https://github.com/ae-hesham/Dual-Axis-Solar-Tracker-MBD-and-Hardware" target="_blank" rel="noopener noreferrer" data-ar="مستودع GitHub">GitHub repository</a></div>
+    <div class="detail-block"><h2 data-ar="مشاريع ذات صلة">Related projects</h2><div class="grid grid--top rel"><a class="tile span-6" href="../project/fan-pcb.html" data-filter="All Projects|PCB Design|Embedded Systems" aria-label="View project: Temperature-Controlled DC Fan Board" aria-label="View project: Temperature-Controlled DC Fan Board" data-ar-aria-label="عرض المشروع: لوحة مروحة تيار مستمر بتحكّم حراري">
+        <div class="tile__media"><img src="../images/projects/fan-pcb-3d.webp" alt="3D render of the temperature-controlled fan board" loading="lazy"></div>
+        <div class="tile__head"><h3 data-ar="لوحة مروحة تيار مستمر بتحكّم حراري">Temperature-Controlled DC Fan Board</h3></div>
+        <p data-ar="لوحة STM32 تقرأ درجة الحرارة وتقود مروحة 12 فولت، وتعمل من مدخل واحد بين 20 و25 فولت مع مصادر 12 و5 و3.3 فولت على اللوحة.">An STM32 board that reads temperature and drives a 12 V fan, powered from a single 20 to 25 V input with 12 V, 5 V and 3.3 V rails on board.</p>
+        <p class="tile__facts" data-ar="تصميم الدوائر المطبوعة · Altium Designer, LTspice, STM32F411, TMP36, Buck converters">PCB Design · Altium Designer, LTspice, STM32F411, TMP36, Buck converters</p>
+        <span class="link" data-ar="عرض المشروع">View project</span>
+      </a><a class="tile span-6" href="../project/core-328pb.html" data-filter="All Projects|PCB Design|Embedded Systems" aria-label="View project: CORE-328PB Microcontroller Module" aria-label="View project: CORE-328PB Microcontroller Module" data-ar-aria-label="عرض المشروع: وحدة المتحكّم CORE-328PB">
+        <div class="tile__media"><img src="../images/projects/core-pcb-3d.webp" alt="3D render of the CORE-328PB module" loading="lazy"></div>
+        <div class="tile__head"><h3 data-ar="وحدة المتحكّم CORE-328PB">CORE-328PB Microcontroller Module</h3></div>
+        <p data-ar="وحدة ATmega328PB تُلحم مباشرة، ببرمجة USB-UART ومسار قدرة بمصدرين، و26 وسادة إدخال/إخراج بحوافّ مثقوبة.">A solder-down ATmega328PB module with USB-UART programming, a source-OR-ed power path and 26 castellated I/O pads.</p>
+        <p class="tile__facts" data-ar="تصميم الدوائر المطبوعة · Altium Designer, ATmega328PB, FT232RL, LM1117">PCB Design · Altium Designer, ATmega328PB, FT232RL, LM1117</p>
+        <span class="link" data-ar="عرض المشروع">View project</span>
+      </a></div></div>
+    <div class="detail-cta">
+      <p class="t-lead" data-ar="لديك مشروع مشابه؟">Have a similar project in mind?</p>
+      <div class="btn-row"><a class="btn btn--primary" href="../contact.html">Start a project<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="../index.html#projects" data-ar="عرض كل الأعمال">See all projects</a></div>
+    </div>
+  </div>
+</main>
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h" data-ar="لديك فكرة؟ لنحوّلها إلى واقع.">Have an idea? Let's build it.</h2>
+        <p class="t-lead" data-ar="سواء احتجت إلى لوحة مطبوعة مخصّصة أو حل إلكتروني متكامل أو نظام مدمج، دعنا نبحث معًا كيف نُخرج مشروعك إلى النور.">Whether you need a custom PCB, a complete electronics solution, or an embedded system, let's discuss how we can bring your project to life.</p>
+      </div>
+      <a class="btn btn--primary btn--xl" href="../contact.html">Start a project<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="../index.html"><img class="logo-mark" src="../favicon.svg" alt="" width="28" height="28"><span data-ar="عبدالرحمن هشام">Abdelrahman Hesham</span></a>
+          <p class="footer__lede" data-ar="القاهرة، مصر">Cairo, Egypt</p>
+        </div>
+        <div class="span-2 footer__col"><h3 data-ar="الصفحات">Pages</h3><ul><li><a href="../index.html#about" data-ar="نبذة">About</a></li><li><a href="../index.html#projects" data-ar="الأعمال">Projects</a></li><li><a href="../index.html#process" data-ar="منهجية العمل">Process</a></li><li><a href="../index.html#services" data-ar="الخدمات">Services</a></li><li><a href="../index.html#experience" data-ar="الخبرات">Experience</a></li></ul></div>
+        <div class="span-2 footer__col"><h3 data-ar="تواصل معي">Contact</h3><ul><li><a href="../index.html#hire" data-ar="تواصل معي">Contact</a></li><li><a href="../contact.html" data-ar="نموذج الطلب">Request Form</a></li><li><a href="mailto:eng.ae.hesham@gmail.com" data-ar="البريد الإلكتروني">Email</a></li><li><a href="../Abdelrahman_Hesham_CV.pdf" data-ar="تحميل سيرتي الذاتية">Download My CV</a></li></ul></div>
+        <div class="span-2 footer__col"><h3 data-ar="الروابط">Links</h3><ul><li><a href="https://www.linkedin.com/in/ae-hesham" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/ae-hesham" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Tools</h3><p class="t-small muted">Product names and logos are trademarks of their owners.</p></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 <span data-ar="عبدالرحمن هشام أحمد عبدالعزيز">Abdelrahman Hesham Ahmed Abdelaziz</span></span>
+        <a class="link" href="../index.html#top" data-ar="العودة إلى الأعلى">Back to Top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions"><a class="btn btn--primary" href="../contact.html">Start a project</a></nav>
+<script type="module" src="../assets/site.js"></script>
+<script type="module" src="../assets/system.js"></script>
+<script type="module" src="../assets/motion/motion.js"></script>
+<script type="module" src="../assets/layout/layout.js"></script>
+</body>
+</html>

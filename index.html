@@ -1,79 +1,393 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Abdelrahman Hesham | Electronics Engineer, PCB Designer</title>
-  <meta name="description" content="Abdelrahman Hesham is an electronics engineer in Cairo. PCB design, power electronics and embedded systems, from schematic to a working unit. Available for selected projects.">
-  <meta name="theme-color" content="#050505">
-  <script>
-    (function () {
-      try {
-        var r = document.documentElement, l = localStorage.getItem("portfolio-lang"), t = localStorage.getItem("portfolio-theme");
-        if (l === "ar") { r.lang = "ar"; r.dir = "rtl"; }
-        if (t === "light") { r.setAttribute("data-theme", "light"); var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", "#F4F5F7"); }
-      } catch (e) {}
-    })();
-  </script>
-  <meta name="author" content="Abdelrahman Hesham">
-  <link rel="canonical" href="https://ae-hesham.github.io/">
-
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Abdelrahman Hesham">
-  <meta property="og:title" content="Abdelrahman Hesham | Electronics Engineer, PCB Designer">
-  <meta property="og:description" content="Engineering Ideas Into Reality. PCB design, power electronics and embedded systems.">
-  <meta property="og:url" content="https://ae-hesham.github.io/">
-  <meta property="og:image" content="https://ae-hesham.github.io/og.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Abdelrahman Hesham | Electronics Engineer, PCB Designer">
-  <meta name="twitter:description" content="Engineering Ideas Into Reality. PCB design, power electronics and embedded systems.">
-  <meta name="twitter:image" content="https://ae-hesham.github.io/og.jpg">
-
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "name": "Abdelrahman Hesham Ahmed Abdelaziz",
-        "alternateName": "Abdelrahman Hesham",
-        "jobTitle": "Electronics Engineer",
-        "url": "https://ae-hesham.github.io/",
-        "image": "https://ae-hesham.github.io/og.jpg",
-        "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
-        "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "Ain Shams University" },
-          { "@type": "CollegeOrUniversity", "name": "Higher Technological Institute" }
-        ],
-        "knowsAbout": ["PCB design", "Power electronics", "Embedded systems", "Altium Designer"],
-        "sameAs": ["https://github.com/ae-hesham", "https://www.linkedin.com/in/ae-hesham"]
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abdelrahman Hesham | Electronics Engineer, PCB Designer</title>
+<meta name="description" content="Abdelrahman Hesham is an electronics engineer in Cairo. PCB design, power electronics and embedded systems, from schematic to a working unit. Available for selected projects.">
+<meta name="author" content="Abdelrahman Hesham">
+<link rel="canonical" href="https://ae-hesham.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Abdelrahman Hesham">
+<meta property="og:title" content="Abdelrahman Hesham | Electronics Engineer, PCB Designer">
+<meta property="og:description" content="Abdelrahman Hesham is an electronics engineer in Cairo. PCB design, power electronics and embedded systems, from schematic to a working unit. Available for selected projects.">
+<meta property="og:url" content="https://ae-hesham.github.io/">
+<meta property="og:image" content="https://ae-hesham.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Abdelrahman Hesham | Electronics Engineer, PCB Designer">
+<meta name="twitter:description" content="Abdelrahman Hesham is an electronics engineer in Cairo. PCB design, power electronics and embedded systems, from schematic to a working unit. Available for selected projects.">
+<meta name="twitter:image" content="https://ae-hesham.github.io/share.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#efe9e0">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<script>(function(){try{var l=localStorage.getItem("portfolio-lang");if(l==="ar"){var r=document.documentElement;r.lang="ar";r.dir="rtl"}}catch(e){}})()</script>
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #efe9e0; --p-surface: #e2d9cb; --p-ink: #22261f; --p-muted: #5a5c53;
+  --p-accent: #2e5b44; --p-accent-ink: #ffffff; --p-action: #2e5b44; --p-action-ink: #ffffff;
+  --p-inv-bg: #22261f; --p-inv-surface: #2e322a; --p-inv-ink: #efe9e0; --p-inv-muted: #a19e96;
+  --p-inv-accent: #efe9e0; --p-inv-accent-ink: #22261f; --p-inv-action: #efe9e0; --p-inv-action-ink: #22261f;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+html[lang="ar"] { --font-display: "IBM Plex Sans Arabic", "Schibsted Grotesk", system-ui, sans-serif; --font-text: "IBM Plex Sans Arabic", "Schibsted Grotesk", system-ui, sans-serif; --display-tracking: 0; --display-tracking-xl: 0; }
+</style>
+<link rel="stylesheet" href="assets/site.css">
+<script>window.SITE_ENDPOINT="https://script.google.com/macros/s/AKfycby92fe1iua-q5WnoMoZVNe0Qsx8vLE1pk0U_8GSybVnPU0-OKTqqn0dJ-g63lre5BgW/exec";window.SITE_EMAIL="eng.ae.hesham@gmail.com"</script>
+<script src="assets/ui-ar.js"></script>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "name": "Abdelrahman Hesham Ahmed Abdelaziz",
+      "alternateName": "Abdelrahman Hesham",
+      "jobTitle": "Electronics Engineer",
+      "url": "https://ae-hesham.github.io/",
+      "image": "https://ae-hesham.github.io/share.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cairo",
+        "addressCountry": "EG"
       },
-      {
-        "@type": "WebSite",
-        "name": "Abdelrahman Hesham",
-        "url": "https://ae-hesham.github.io/"
-      }
-    ]
-  }
-  </script>
-  <script type="module" crossorigin src="./assets/index-C3ykxUIx.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-_wpq979C.css">
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Ain Shams University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Higher Technological Institute"
+        }
+      ],
+      "knowsAbout": [
+        "PCB design",
+        "Power electronics",
+        "Embedded systems",
+        "Altium Designer"
+      ],
+      "sameAs": [
+        "https://github.com/ae-hesham",
+        "https://www.linkedin.com/in/ae-hesham"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "name": "Abdelrahman Hesham",
+      "url": "https://ae-hesham.github.io/"
+    }
+  ]
+}
+</script>
 </head>
 <body>
-  <div id="root"></div>
-  <noscript>
-    <div style="max-width:640px;margin:20vh auto;padding:0 24px;color:#fff;font:18px/1.6 system-ui,sans-serif">
-      <h1 style="font-weight:300">Abdelrahman Hesham</h1>
-      <p>Electronics Engineer | PCB Designer | Embedded Systems Developer. Cairo, Egypt.</p>
-      <p>This portfolio needs JavaScript. You can reach me at
-        <a style="color:#bbb" href="mailto:eng.ae.hesham@gmail.com">eng.ae.hesham@gmail.com</a>,
-        <a style="color:#bbb" href="https://www.linkedin.com/in/ae-hesham">LinkedIn</a> or
-        <a style="color:#bbb" href="https://github.com/ae-hesham">GitHub</a>.</p>
+<!-- type: service. deal: hero split, nav-mega, close-type, footer-columns, rhythm space, buttons arrow, mark: the client's AH logo.
+     palette clay-pine (solder-mask green on a warm board-grey stone), type schibsted (Arabic: IBM Plex Sans Arabic), radius soft.
+     moments: word-highlight (the field-fault statement), pinned-chapters (the process, four steps with the client's own drawings). -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top" data-ar="انتقل إلى المحتوى">Skip to content</a>
+    <a class="nav__logo" href="#top"><img class="logo-mark" src="favicon.svg" alt="" width="28" height="28"><span data-ar="عبدالرحمن هشام">Abdelrahman Hesham</span></a>
+    <nav class="nav__links" aria-label="Main" aria-label="Main" data-ar-aria-label="القائمة الرئيسية">
+      <div class="nav__item"><a class="nav__link" href="#about" data-ar="نبذة">About</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="#projects"><span data-ar="الأعمال">Projects</span> <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3"><p class="t-label" data-ar="أعمال مختارة.">Selected works</p><a href="project/psk-gate-system.html"><b data-ar="نظام بوابة PSK">PSK Gate System</b><span data-ar="حلول إلكترونية متكاملة">Complete Electronics Solutions</span></a><a href="project/solar-tracker.html"><b data-ar="متتبّع شمسي ثنائي المحور">Dual-Axis Solar Tracker</b><span data-ar="تطوير الإلكترونيات">Electronics Development</span></a><a href="project/fan-pcb.html"><b data-ar="لوحة مروحة تيار مستمر بتحكّم حراري">Temperature-Controlled DC Fan Board</b><span data-ar="تصميم الدوائر المطبوعة">PCB Design</span></a><a href="project/core-328pb.html"><b data-ar="وحدة المتحكّم CORE-328PB">CORE-328PB Microcontroller Module</b><span data-ar="تصميم الدوائر المطبوعة">PCB Design</span></a></div>
+            <div class="menu-col span-3"><p class="t-label">&nbsp;</p><a href="project/power-supply-7-output.html"><b data-ar="مصدر تغذية بسبعة مخارج">7-Output Power Supply</b><span data-ar="تصميم الدوائر المطبوعة">PCB Design</span></a><a href="project/h-bridge-driver.html"><b data-ar="مشغّل جسر H لمحرّكين">Dual-Motor H-Bridge Driver</b><span data-ar="تصميم الدوائر المطبوعة">PCB Design</span></a><a href="project/exoskeleton.html"><b data-ar="هيكل خارجي مساعد للأطراف السفلية">Assistive Lower-Limb Exoskeleton</b><span data-ar="حلول إلكترونية متكاملة">Complete Electronics Solutions</span></a></div>
+            <a class="menu-card span-3 start-10" href="project/solar-tracker.html">
+              <div class="panel"><img class="frame__img" src="images/projects/solar-pcb-3d.webp" alt="3D render of the dual-axis solar tracker PCB" loading="lazy"></div>
+              <span class="t-card" data-ar="متتبّع شمسي ثنائي المحور">Dual-Axis Solar Tracker</span>
+              <span class="t-small muted" data-ar="تطوير الإلكترونيات">Electronics Development</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#process" data-ar="منهجية العمل">Process</a></div>
+      <div class="nav__item"><a class="nav__link" href="#services" data-ar="الخدمات">Services</a></div>
+      <div class="nav__item"><a class="nav__link" href="#experience" data-ar="الخبرات">Experience</a></div>
+    </nav>
+    <div class="nav__actions">
+      <button class="nav__link lang-toggle" id="lang-toggle" type="button" lang="ar" aria-label="Switch language to Arabic">عربي</button>
+      <a class="btn btn--primary" href="contact.html">Start a project</a>
     </div>
-  </noscript>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu" aria-label="Menu" data-ar-aria-label="القائمة"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+<noscript><p class="noscript">Electronics Engineer | PCB Designer | Embedded Systems Developer. Cairo, Egypt. <a href="mailto:eng.ae.hesham@gmail.com">eng.ae.hesham@gmail.com</a> · <a href="https://www.linkedin.com/in/ae-hesham">LinkedIn</a> · <a href="https://github.com/ae-hesham">GitHub</a></p></noscript>
+<main id="top">
+  <section class="hero hero--split" id="home" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span><span data-ar="متاح لمشاريع مختارة">Available for selected projects</span> · <span data-ar="متاح للدوام الكامل والتعاقد">Open to full-time and contract</span></p>
+        <h1 id="hero-h" data-ar="عبدالرحمن هشام">Abdelrahman Hesham</h1>
+        <p class="hero__role" data-ar="مهندس إلكترونيات | مصمّم دوائر مطبوعة | مطوّر نظم مدمجة">Electronics Engineer | PCB Designer | Embedded Systems Developer</p>
+        <p class="hero__lead" data-ar="حلول إلكترونية ذكية، تحوّل المفاهيم الهندسية المعقّدة إلى هاردوير موثوق ودوائر مطبوعة ونظم مدمجة.">Intelligent electronic solutions: complex engineering concepts turned into reliable hardware, PCB designs and embedded systems.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="contact.html">Start a project<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#projects" data-ar="استعرض أعمالي">Explore my work</a></div>
+        <p class="hero__links"><a class="link" href="contact.html?service=employment" data-ar="اعرض فرصة عمل">Offer a role</a><a class="link" href="https://www.linkedin.com/in/ae-hesham" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="link" href="https://github.com/ae-hesham" target="_blank" rel="noopener noreferrer">GitHub</a><a class="link" href="mailto:eng.ae.hesham@gmail.com">eng.ae.hesham@gmail.com</a></p>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="images/portrait.webp" data-ar-src="images/portrait-ar.webp" alt="Portrait of Abdelrahman Hesham" data-ar-alt="صورة عبدالرحمن هشام" style="--ly-pos: 50% 8%" width="1024" height="1536" fetchpriority="high">
+      </div>
+    </div></div>
+  </section>
+  <section class="section g2" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head"><h2 id="about-h" data-ar="ما وراء الهندسة.">Beyond engineering.</h2></div>
+        <div class="grid grid--top fill">
+          <div class="span-6 prose"><p data-ar="عبدالرحمن هشام مهندس إلكترونيات من القاهرة، متخصّص في إلكترونيات القدرة وتصميم الدوائر المطبوعة التناظرية: مصادر التغذية بالتبديل، والتغذية المعزولة، وشحن بطاريات الليثيوم أيون وحمايتها.">Abdelrahman Hesham is an electronics engineer based in Cairo, specialising in power electronics and analog PCB design: switch-mode supplies, isolated power, and Li-ion charging and protection.</p><p data-ar="أكمل أعماله نظام PSK Gate، بوابة لتوقيت السباقات في مضامير الملاعب، رافقها من المخطط وتصميم اللوحة حتى اعتماد العميل، وجمّع منها 12 وحدة تعمل بكفاءة.">His most complete work is the PSK Gate System, a race-timing gate for stadium tracks. He carried it from schematic and layout through client validation, and assembled 12 working units.</p><p data-ar="لا تُعتمد لديه لوحة قبل أن يتحقق من تصميمها في LTspice وSimulink، ثم يختبر النتيجة على المقعد بالأوسيلوسكوب والملتيميتر.">Every design is verified in LTspice and Simulink before a board is committed, then proven on the bench with an oscilloscope and a multimeter.</p><p data-ar="يستكمل ماجستير الميكاترونكس في جامعة عين شمس، ويبحث في تصميم دوائر أمامية تناظرية متكاملة لقياس التيار وعزم الدوران. ويتطلّع إلى عمل في تصميم الهاردوير، في إلكترونيات القدرة أو الدوائر المطبوعة التناظرية، ولا يمانع الانتقال إلى بلد آخر.">He is completing an M.Sc. in Mechatronics at Ain Shams University, researching analog front-end IC design for current and torque sensing. He is looking for hardware design work in power electronics or analog PCB design, and is open to relocating.</p></div>
+          <div class="frame frame--photo frame--fill span-6 start-7"><img class="frame__img" src="images/projects/solar-pcb-3d.webp" alt="3D render of the dual-axis solar tracker PCB" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="grid grid--top">
+        <ul class="rows span-6"><li><span class="rows__name"><span data-ar="مقيم في">Based in</span><small data-ar="القاهرة، مصر. منفتح على الانتقال.">Cairo, Egypt. Open to relocation.</small></span></li><li><span class="rows__name"><span data-ar="الدراسة">Studying</span><small data-ar="ماجستير هندسة الميكاترونكس، جامعة عين شمس (المتوقع نوفمبر 2027)">M.Sc. Mechatronics Engineering, Ain Shams University (expected Nov 2027)</small></span></li><li><span class="rows__name"><span data-ar="البحث">Research</span><small data-ar="دائرة أمامية تناظرية دقيقة لقياس التيار وعزم الدوران">Precision analog front-end IC for current and torque sensing</small></span></li><li><span class="rows__name"><span data-ar="اللغات">Languages</span><small data-ar="العربية (لغة الأم)، الإنجليزية (B2)">Arabic (native), English (B2)</small></span></li></ul>
+        <ul class="rows span-6 start-7" aria-label="Key figures" aria-label="Key figures" data-ar-aria-label="أرقام تعكس الخبرة" id="figures"><li><span class="rows__name"><span data-ar="سنوات في المجال">Years in the field</span><small data-ar="منذ أول تدريب هندسي، مايو 2023">Since the first engineering internship, May 2023</small></span><span class="rows__value" data-since="2023-05" data-suffix="+">3+</span></li><li><span class="rows__name"><span data-ar="مشاريع موثّقة">Projects documented</span><small data-ar="دراسات حالة ضمن الأعمال المختارة">Case studies in Selected Works</small></span><span class="rows__value" data-suffix="">7</span></li><li><span class="rows__name"><span data-ar="تصاميم دوائر مطبوعة">PCB designs</span><small data-ar="مخطط وتصميم لوحة في Altium Designer">Schematic and layout in Altium Designer</small></span><span class="rows__value" data-suffix="">6</span></li><li><span class="rows__name"><span data-ar="مشاريع أتمتة">Automation projects</span><small data-ar="أتمتة مصانع ومنازل ذكية">Factory and smart-home automation</small></span><span class="rows__value" data-suffix="+">18+</span></li><li><span class="rows__name"><span data-ar="مشاريع روبوتات">Robotics projects</span><small data-ar="التحكم في الحركة والميكاترونكس">Motion control and mechatronics</small></span><span class="rows__value" data-suffix="">3</span></li><li><span class="rows__name"><span data-ar="نماذج MBD">MBD models</span><small data-ar="التصميم القائم على النماذج في Simulink">Model-based design in Simulink</small></span><span class="rows__value" data-suffix="">32</span></li><li hidden data-live-row><span class="rows__name"><span data-ar="تواصلوا معي">People who got in touch</span><small data-ar="عدد محسوب مباشرة من نماذج التواصل">Counted live from the contact forms</small></span><span class="rows__value" data-live-count data-suffix=""></span></li></ul>
+      </div>
+    </div>
+  </section>
+  <section class="section statement" id="field" data-moment="word-highlight" aria-label="Beyond engineering." aria-label="Beyond engineering." data-ar-aria-label="ما وراء الهندسة.">
+    <div class="wrap">
+      <p class="mo-wh__text" data-ar-html="إذا تعطّل نظام في الميدان، بدأ بالبحث عن السبب ال&lt;strong&gt;مادي&lt;/strong&gt;. وفي بوابة PSK كان السبب تداخل أشعة الشروق مع حسّاسات الأشعة تحت الحمراء، فأزاله باستخدام حسّاس بمصباح أحمر.">When a system misbehaves in the field, he looks for the <strong>physical cause</strong> first. On the PSK Gate it was sunrise interference on the IR sensors, and a red-LED sensor removed it.</p>
+    </div>
+  </section>
+  <section class="section" id="expertise" aria-labelledby="expertise-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6 stack-5">
+        <div class="section-head"><h2 id="expertise-h" data-ar="الخبرات التقنية">Technical expertise</h2><p data-ar="الأدوات والتخصصات التي أعتمد عليها في عملي اليومي، كما وردت في سيرتي الذاتية.">The tools and disciplines I use day to day, taken from my CV.</p></div>
+        <div class="ex-table"><div class="ex-row"><h3 data-ar="تصميم الدوائر المطبوعة">PCB Design</h3><ul aria-label="PCB Design: tools and skills" aria-label="PCB Design: tools and skills" data-ar-aria-label="تصميم الدوائر المطبوعة: الأدوات والمهارات"><li dir="auto"><span>Altium Designer</span></li><li dir="auto"><img class="ic" src="assets/icons/kicad.svg" alt="" width="18" height="18"><span>KiCad</span></li><li dir="auto"><span data-ar="رسم المخططات">Schematic capture</span></li><li dir="auto"><span data-ar="تصميم اللوحة المطبوعة">PCB layout</span></li><li dir="auto"><span data-ar="اختيار المكوّنات">Component selection</span></li><li dir="auto"><span data-ar="التصميم للتصنيع">Design for manufacturing</span></li><li dir="auto"><span data-ar="معايير IPC">IPC standards</span></li></ul></div><div class="ex-row"><h3 data-ar="النظم المدمجة">Embedded Systems</h3><ul aria-label="Embedded Systems: tools and skills" aria-label="Embedded Systems: tools and skills" data-ar-aria-label="النظم المدمجة: الأدوات والمهارات"><li dir="auto"><img class="ic" src="assets/icons/c-plusplus.svg" alt="" width="18" height="18"><span>C / C++</span></li><li dir="auto"><img class="ic" src="assets/icons/python.svg" alt="" width="18" height="18"><span>Python</span></li><li dir="auto"><span>AVR (ATmega)</span></li><li dir="auto"><span>PIC</span></li><li dir="auto"><img class="ic" src="assets/icons/stmicroelectronics.svg" alt="" width="18" height="18"><span>STM32</span></li><li dir="auto"><img class="ic" src="assets/icons/raspberry-pi.svg" alt="" width="18" height="18"><span>Raspberry Pi</span></li><li dir="auto"><span>UART</span></li><li dir="auto"><span>I2C</span></li><li dir="auto"><img class="ic" src="assets/icons/git.svg" alt="" width="18" height="18"><span>Git</span></li></ul></div><div class="ex-row"><h3 data-ar="هندسة الإلكترونيات">Electronics Engineering</h3><ul aria-label="Electronics Engineering: tools and skills" aria-label="Electronics Engineering: tools and skills" data-ar-aria-label="هندسة الإلكترونيات: الأدوات والمهارات"><li dir="auto"><span data-ar="الإلكترونيات التناظرية">Analog electronics</span></li><li dir="auto"><span data-ar="إلكترونيات القدرة">Power electronics</span></li><li dir="auto"><span data-ar="SMPS: Buck وBoost وFlyback">SMPS: buck, boost, flyback</span></li><li dir="auto"><span data-ar="التغذية المعزولة">Isolated power</span></li><li dir="auto"><span data-ar="شحن بطاريات الليثيوم أيون وحمايتها">Li-ion charging and protection</span></li><li dir="auto"><span>EMC</span></li><li dir="auto"><span>LTspice</span></li><li dir="auto"><span>MATLAB / Simulink</span></li></ul></div><div class="ex-row"><h3 data-ar="تطوير الهاردوير">Hardware Development</h3><ul aria-label="Hardware Development: tools and skills" aria-label="Hardware Development: tools and skills" data-ar-aria-label="تطوير الهاردوير: الأدوات والمهارات"><li dir="auto"><span data-ar="بناء النماذج الأولية">Hardware prototyping</span></li><li dir="auto"><span data-ar="تشغيل اللوحات لأول مرة">Board bring-up</span></li><li dir="auto"><span data-ar="تتبّع الأعطال">Debugging</span></li><li dir="auto"><span data-ar="الأوسيلوسكوب والملتيميتر">Oscilloscope and DMM</span></li><li dir="auto"><span data-ar="لحام SMD وإعادة التسخين">SMD soldering and reflow</span></li><li dir="auto"><span data-ar="الاختبار والتحقق">Testing and validation</span></li></ul></div><div class="ex-row"><h3 data-ar="التحكم والأتمتة">Control and Automation</h3><ul aria-label="Control and Automation: tools and skills" aria-label="Control and Automation: tools and skills" data-ar-aria-label="التحكم والأتمتة: الأدوات والمهارات"><li dir="auto"><img class="ic" src="assets/icons/siemens.svg" alt="" width="18" height="18"><span>Siemens TIA Portal</span></li><li dir="auto"><span data-ar="PLC (Ladder وSCL)">PLC (Ladder and SCL)</span></li><li dir="auto"><span>SCADA / HMI</span></li><li dir="auto"><span data-ar="ضبط PID">PID tuning</span></li><li dir="auto"><span data-ar="Stateflow وSimscape">Stateflow and Simscape</span></li></ul></div></div>
+      </div>
+      <div class="span-6 start-7 frame frame--photo frame--fill ex-photo"><img class="frame__img" src="images/projects/core-pcb-top.webp" alt="" loading="lazy"></div>
+    </div>
+  </section>
+  <section class="section g2" id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head section-head--row">
+          <div><h2 id="projects-h" data-ar="أعمال مختارة.">Selected works.</h2><p data-ar="حلول هندسية تجمع بين الدقة والإبداع والإتقان التقني.">Engineering solutions built with precision, creativity, and technical excellence.</p></div>
+          <div class="filters" role="group" aria-label="Filter projects" aria-label="Filter projects" data-ar-aria-label="تصفية الأعمال"><button class="pill" type="button" data-filter-btn="All Projects" aria-pressed="true" data-ar="كل الأعمال">All projects</button><button class="pill" type="button" data-filter-btn="PCB Design" aria-pressed="false" data-ar="تصميم الدوائر المطبوعة">PCB design</button><button class="pill" type="button" data-filter-btn="Embedded Systems" aria-pressed="false" data-ar="النظم المدمجة">Embedded systems</button><button class="pill" type="button" data-filter-btn="Electronics" aria-pressed="false" data-ar="الإلكترونيات">Electronics</button></div>
+        </div>
+        <div class="grid grid--top" data-projects>
+      <a class="tile span-4" href="project/psk-gate-system.html" data-filter="All Projects|PCB Design|Electronics" aria-label="View project: PSK Gate System" aria-label="View project: PSK Gate System" data-ar-aria-label="عرض المشروع: نظام بوابة PSK">
+        <div class="tile__media tile__media--mono" aria-hidden="true"><span>PSK</span></div>
+        <div class="tile__head"><h3 data-ar="نظام بوابة PSK">PSK Gate System</h3></div>
+        <p data-ar="بوابة لتوقيت سباقات الرياضيين في مضامير الملاعب، نُفّذت من المخطط وتصميم اللوحة حتى اعتماد العميل وتسليم 12 وحدة.">A race-timing gate for athletes at stadium tracks, taken from schematic and layout through client validation to 12 delivered units.</p>
+        <p class="tile__facts" data-ar="حلول إلكترونية متكاملة · Altium Designer, Raspberry Pi, Optex CDD-100N-R, Optocoupler, USB Type-C">Complete Electronics Solutions · Altium Designer, Raspberry Pi, Optex CDD-100N-R, Optocoupler, USB Type-C</p>
+        <span class="link" data-ar="عرض المشروع">View project</span>
+      </a>
+      <a class="tile span-4" href="project/solar-tracker.html" data-filter="All Projects|PCB Design|Electronics" aria-label="View project: Dual-Axis Solar Tracker" aria-label="View project: Dual-Axis Solar Tracker" data-ar-aria-label="عرض المشروع: متتبّع شمسي ثنائي المحور">
+        <div class="tile__media"><img src="images/projects/solar-pcb-3d.webp" alt="3D render of the dual-axis solar tracker PCB" loading="lazy"></div>
+        <div class="tile__head"><h3 data-ar="متتبّع شمسي ثنائي المحور">Dual-Axis Solar Tracker</h3></div>
+        <p data-ar="نموذج Simulink لمتتبّع شمسي مع شحن البطارية، إضافةً إلى لوحة مطبوعة من طبقتين لسلسلة القدرة نفسها.">Simulink model of a solar tracker with battery charging, plus the 2-layer PCB for the same power chain.</p>
+        <p class="tile__facts" data-ar="تطوير الإلكترونيات · Simulink, Altium Designer, CN3791, MT3608, INA219, ATmega328P">Electronics Development · Simulink, Altium Designer, CN3791, MT3608, INA219, ATmega328P</p>
+        <span class="link" data-ar="عرض المشروع">View project</span>
+      </a>
+      <a class="tile span-4" href="project/fan-pcb.html" data-filter="All Projects|PCB Design|Embedded Systems" aria-label="View project: Temperature-Controlled DC Fan Board" aria-label="View project: Temperature-Controlled DC Fan Board" data-ar-aria-label="عرض المشروع: لوحة مروحة تيار مستمر بتحكّم حراري">
+        <div class="tile__media"><img src="images/projects/fan-pcb-3d.webp" alt="3D render of the temperature-controlled fan board" loading="lazy"></div>
+        <div class="tile__head"><h3 data-ar="لوحة مروحة تيار مستمر بتحكّم حراري">Temperature-Controlled DC Fan Board</h3></div>
+        <p data-ar="لوحة STM32 تقرأ درجة الحرارة وتقود مروحة 12 فولت، وتعمل من مدخل واحد بين 20 و25 فولت مع مصادر 12 و5 و3.3 فولت على اللوحة.">An STM32 board that reads temperature and drives a 12 V fan, powered from a single 20 to 25 V input with 12 V, 5 V and 3.3 V rails on board.</p>
+        <p class="tile__facts" data-ar="تصميم الدوائر المطبوعة · Altium Designer, LTspice, STM32F411, TMP36, Buck converters">PCB Design · Altium Designer, LTspice, STM32F411, TMP36, Buck converters</p>
+        <span class="link" data-ar="عرض المشروع">View project</span>
+      </a>
+        </div>
+      </div>
+      <div class="grid grid--top" data-projects>
+      <a class="tile span-3" href="project/core-328pb.html" data-filter="All Projects|PCB Design|Embedded Systems" aria-label="View project: CORE-328PB Microcontroller Module" aria-label="View project: CORE-328PB Microcontroller Module" data-ar-aria-label="عرض المشروع: وحدة المتحكّم CORE-328PB">
+        <div class="tile__media"><img src="images/projects/core-pcb-3d.webp" alt="3D render of the CORE-328PB module" loading="lazy"></div>
+        <div class="tile__head"><h3 data-ar="وحدة المتحكّم CORE-328PB">CORE-328PB Microcontroller Module</h3></div>
+        <p data-ar="وحدة ATmega328PB تُلحم مباشرة، ببرمجة USB-UART ومسار قدرة بمصدرين، و26 وسادة إدخال/إخراج بحوافّ مثقوبة.">A solder-down ATmega328PB module with USB-UART programming, a source-OR-ed power path and 26 castellated I/O pads.</p>
+        <p class="tile__facts" data-ar="تصميم الدوائر المطبوعة · Altium Designer, ATmega328PB, FT232RL, LM1117">PCB Design · Altium Designer, ATmega328PB, FT232RL, LM1117</p>
+        <span class="link" data-ar="عرض المشروع">View project</span>
+      </a>
+      <a class="tile span-3" href="project/power-supply-7-output.html" data-filter="All Projects|PCB Design|Electronics" aria-label="View project: 7-Output Power Supply" aria-label="View project: 7-Output Power Supply" data-ar-aria-label="عرض المشروع: مصدر تغذية بسبعة مخارج">
+        <div class="tile__media tile__media--mono" aria-hidden="true"><span>PSU</span></div>
+        <div class="tile__head"><h3 data-ar="مصدر تغذية بسبعة مخارج">7-Output Power Supply</h3></div>
+        <p data-ar="محوّل Flyback معزول تتبعه مراحل Buck، ويعطي مصادر ثابتة وقابلة للضبط من لوحة واحدة.">An isolated flyback with buck stages behind it, giving fixed and adjustable rails from one board.</p>
+        <p class="tile__facts" data-ar="تصميم الدوائر المطبوعة · Altium Designer, Flyback, Buck converters">PCB Design · Altium Designer, Flyback, Buck converters</p>
+        <span class="link" data-ar="عرض المشروع">View project</span>
+      </a>
+      <a class="tile span-3" href="project/h-bridge-driver.html" data-filter="All Projects|PCB Design|Electronics" aria-label="View project: Dual-Motor H-Bridge Driver" aria-label="View project: Dual-Motor H-Bridge Driver" data-ar-aria-label="عرض المشروع: مشغّل جسر H لمحرّكين">
+        <div class="tile__media tile__media--mono" aria-hidden="true"><span>H-B</span></div>
+        <div class="tile__head"><h3 data-ar="مشغّل جسر H لمحرّكين">Dual-Motor H-Bridge Driver</h3></div>
+        <p data-ar="مشغّل MOSFET للتحكم في اتجاه المحرّك وسرعته، على لوحة من طبقتين صُنّعت واختُبرت.">A MOSFET driver for motor direction and speed, on a 2-layer board that was fabricated and tested.</p>
+        <p class="tile__facts" data-ar="تصميم الدوائر المطبوعة · Altium Designer, MOSFET H-bridge">PCB Design · Altium Designer, MOSFET H-bridge</p>
+        <span class="link" data-ar="عرض المشروع">View project</span>
+      </a>
+      <a class="tile span-3" href="project/exoskeleton.html" data-filter="All Projects|Electronics" aria-label="View project: Assistive Lower-Limb Exoskeleton" aria-label="View project: Assistive Lower-Limb Exoskeleton" data-ar-aria-label="عرض المشروع: هيكل خارجي مساعد للأطراف السفلية">
+        <div class="tile__media tile__media--mono" aria-hidden="true"><span>EXO</span></div>
+        <div class="tile__head"><h3 data-ar="هيكل خارجي مساعد للأطراف السفلية">Assistive Lower-Limb Exoskeleton</h3></div>
+        <p data-ar="مشروع تخرّجه في البكالوريوس: هيكل خارجي مكتمل يعمل بكفاءة، نفّذه فريق من 6 أفراد بقيادته.">His B.Sc. graduation project: a fully built, working exoskeleton, built by a team of 6 under his lead.</p>
+        <p class="tile__facts" data-ar="حلول إلكترونية متكاملة · NEMA 17 motors, RISC-V controller, Gyroscope, Limit switches">Complete Electronics Solutions · NEMA 17 motors, RISC-V controller, Gyroscope, Limit switches</p>
+        <span class="link" data-ar="عرض المشروع">View project</span>
+      </a>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="process" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="process-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="process-h" data-ar="من الفكرة إلى التنفيذ.">From concept to reality.</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3><span class="step-num">01</span> <span data-ar="الاستكشاف">Discovery</span></h3>
+            <p data-ar="فهم متطلبات المشروع، وتحديد التحديات التقنية، وصياغة الأهداف الهندسية.">Understand project requirements, identify technical challenges, and define the engineering objectives.</p>
+            <figure class="mo-pc__visual"><img src="images/projects/solar-simulink.webp" alt="Top-level Simulink block diagram of the solar tracker system" data-ar-alt="مخطط كتل Simulink للنظام الشمسي" width="1600" height="1000" loading="lazy"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3><span class="step-num">02</span> <span data-ar="الهندسة والتصميم">Engineering &amp; Design</span></h3>
+            <p data-ar="بناء المعمارية، وتصميم الدوائر، واختيار المكوّنات، وإعداد تصميم اللوحات المطبوعة.">Develop the architecture, design circuits, select components, and create PCB layouts.</p>
+            <figure class="mo-pc__visual"><img src="images/projects/core-schematic.webp" alt="Rev A schematic of the CORE-328PB" data-ar-alt="مخطط الدائرة Rev A للوحة CORE-328PB" width="1600" height="1000" loading="lazy"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3><span class="step-num">03</span> <span data-ar="التطوير والاختبار">Development &amp; Testing</span></h3>
+            <p data-ar="تطوير الهاردوير والفيرموير، ودمج المكوّنات، وإجراء الاختبارات الوظيفية.">Develop hardware and firmware, integrate components, and perform functional testing.</p>
+            <figure class="mo-pc__visual"><img src="images/projects/fan-pcb-layout.webp" alt="Top copper layer of the fan board" data-ar-alt="الطبقة النحاسية العلوية للوحة المروحة" width="1600" height="1000" loading="lazy"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3><span class="step-num">04</span> <span data-ar="التسليم">Delivery</span></h3>
+            <p data-ar="تسليم الملفات الهندسية المتفق عليها والتوثيق والنماذج الأولية والنتائج النهائية للمشروع.">Deliver agreed engineering files, documentation, prototypes, and final project results.</p>
+            <figure class="mo-pc__visual"><img src="images/projects/core-pcb-3d.webp" alt="3D render of the CORE-328PB module, top side" data-ar-alt="تصيير ثلاثي الأبعاد لوحدة CORE-328PB" width="1600" height="1000" loading="lazy"></figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+  <section class="section g2" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head"><h2 id="services-h" data-ar="الخدمات الهندسية.">Engineering services.</h2><p data-ar="من تصميم لوحة واحدة إلى منتج إلكتروني متكامل، أقدّم حلولًا هندسية مصمّمة وفق احتياجاتك.">From individual PCB designs to complete electronic products, I provide engineering solutions tailored to your requirements.</p></div>
+        <div class="grid grid--top"><article class="card card--row card--open span-6">
+          <h3 data-ar="تصميم وتطوير الدوائر المطبوعة"><span class="step-num">01</span> PCB Design &amp; Development</h3>
+          <p data-ar="مخطط الدائرة وتصميم اللوحة جاهزان للتصنيع.">Schematic and layout for your circuit, ready for fabrication.</p>
+          <ul class="bullets" aria-label="PCB Design &amp; Development: what is included" aria-label="PCB Design &amp; Development: what is included" data-ar-aria-label="تصميم وتطوير الدوائر المطبوعة: ما تشمله الخدمة"><li data-ar="تصميم المخططات">Schematic design</li><li data-ar="تصميم اللوحة المطبوعة">PCB layout</li><li data-ar="توجيه المسارات">PCB routing</li><li data-ar="اختيار المكوّنات">Component selection</li><li data-ar="مراجعة قابلية التصنيع (DFM)">DFM review</li><li data-ar="تحسين التصميم">Design optimization</li></ul>
+          <a class="link" href="contact.html?service=pcb" aria-label="Request this service: PCB Design &amp; Development" data-ar-aria-label="اطلب هذه الخدمة: تصميم وتطوير الدوائر المطبوعة" data-ar="اطلب هذه الخدمة">Request this service</a>
+          <div class="panel"><img class="frame__img" src="images/projects/fan-pcb-3d-top.webp" alt="" loading="lazy"></div>
+        </article>
+        <article class="card card--row card--open span-6">
+          <h3 data-ar="مشاريع إلكترونية متكاملة"><span class="step-num">02</span> Complete Electronics Projects</h3>
+          <p data-ar="من المتطلبات إلى نموذج أولي يعمل.">From requirements to a working prototype.</p>
+          <ul class="bullets" aria-label="Complete Electronics Projects: what is included" aria-label="Complete Electronics Projects: what is included" data-ar-aria-label="مشاريع إلكترونية متكاملة: ما تشمله الخدمة"><li data-ar="معمارية النظام الإلكتروني">Electronics architecture</li><li data-ar="تطوير الدوائر">Circuit development</li><li data-ar="دمج المكوّنات">Component integration</li><li data-ar="بناء النماذج الأولية">Hardware prototyping</li><li data-ar="الاختبار وتشخيص الأعطال">Testing and troubleshooting</li><li data-ar="حلول عتاد متكاملة">Complete hardware solutions</li></ul>
+          <a class="link" href="contact.html?service=complete" aria-label="Request this service: Complete Electronics Projects" data-ar-aria-label="اطلب هذه الخدمة: مشاريع إلكترونية متكاملة" data-ar="اطلب هذه الخدمة">Request this service</a>
+          <div class="panel"><img class="frame__img" src="images/projects/solar-pcb-3d.webp" alt="" loading="lazy"></div>
+        </article></div>
+      </div>
+      <div class="grid grid--top"><article class="card card--row card--open span-4">
+          <h3 data-ar="النظم المدمجة"><span class="step-num">03</span> Embedded Systems</h3>
+          <p data-ar="عتاد المتحكّمات الدقيقة والبرمجيات التي تعمل عليه.">Microcontroller hardware and the firmware that runs on it.</p>
+          <ul class="bullets" aria-label="Embedded Systems: what is included" aria-label="Embedded Systems: what is included" data-ar-aria-label="النظم المدمجة: ما تشمله الخدمة"><li data-ar="برمجة المتحكّمات (AVR وSTM32)">Microcontroller programming (AVR, STM32)</li><li data-ar="تطوير الفيرموير">Firmware development</li><li data-ar="دمج الحسّاسات">Sensor integration</li><li data-ar="بروتوكولات الاتصال (UART وI2C)">Communication protocols (UART, I2C)</li><li data-ar="دمج الهاردوير مع البرمجيات">Hardware and firmware integration</li></ul>
+          <a class="link" href="contact.html?service=embedded" aria-label="Request this service: Embedded Systems" data-ar-aria-label="اطلب هذه الخدمة: النظم المدمجة" data-ar="اطلب هذه الخدمة">Request this service</a>
+          <div class="panel"><img class="frame__img" src="images/projects/core-pcb-top.webp" alt="" loading="lazy"></div>
+        </article>
+        <article class="card card--row card--open span-4">
+          <h3 data-ar="حلول هندسية مخصّصة"><span class="step-num">04</span> Custom Engineering Solutions</h3>
+          <p data-ar="دعم هندسي يُبنى حول مشكلتك.">Engineering help shaped around your problem.</p>
+          <ul class="bullets" aria-label="Custom Engineering Solutions: what is included" aria-label="Custom Engineering Solutions: what is included" data-ar-aria-label="حلول هندسية مخصّصة: ما تشمله الخدمة"><li data-ar="استشارات تقنية">Technical consultation</li><li data-ar="تشخيص أعطال الإلكترونيات">Electronics troubleshooting</li><li data-ar="تطوير المنتجات">Product development</li><li data-ar="البحث الهندسي">Engineering research</li><li data-ar="حلول عتاد مخصّصة">Custom hardware solutions</li></ul>
+          <a class="link" href="contact.html?service=custom" aria-label="Request this service: Custom Engineering Solutions" data-ar-aria-label="اطلب هذه الخدمة: حلول هندسية مخصّصة" data-ar="اطلب هذه الخدمة">Request this service</a>
+          <div class="panel"><img class="frame__img" src="images/projects/solar-simulink.webp" alt="" loading="lazy"></div>
+        </article>
+        <article class="card card--row card--open span-4">
+          <h3 data-ar="تعاون مهني"><span class="step-num">05</span> Professional Collaboration</h3>
+          <p data-ar="العمل مع فريقك، عن بُعد أو من مقرّك.">Working with your team, remotely or on site.</p>
+          <ul class="bullets" aria-label="Professional Collaboration: what is included" aria-label="Professional Collaboration: what is included" data-ar-aria-label="تعاون مهني: ما تشمله الخدمة"><li data-ar="عمل هندسي حر">Freelance engineering</li><li data-ar="التعاون عن بُعد">Remote collaboration</li><li data-ar="التعاون مع الفرق التقنية">Technical team collaboration</li><li data-ar="شراكات هندسية">Engineering partnerships</li><li data-ar="فرص التدريب والتوظيف">Internship and employment opportunities</li></ul>
+          <a class="link" href="contact.html?service=collab" aria-label="Request this service: Professional Collaboration" data-ar-aria-label="اطلب هذه الخدمة: تعاون مهني" data-ar="اطلب هذه الخدمة">Request this service</a>
+          <div class="panel"><img class="frame__img" src="images/projects/core-schematic.webp" alt="" loading="lazy"></div>
+        </article></div>
+    </div>
+  </section>
+  <section class="section g2" id="experience" aria-labelledby="experience-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head section-head--row"><div><h2 id="experience-h" data-ar="المسيرة المهنية.">Professional journey.</h2></div><a class="link" href="Abdelrahman_Hesham_CV.pdf" download data-ar="تحميل سيرتي الذاتية">Download my CV</a></div>
+        <div class="grid grid--top">
+          <div class="span-6"><div class="exp-group stack-4"><h3 data-ar="الخبرة المهنية">Professional experience</h3><ul class="rows"><li><span class="rows__name"><span data-ar="مهندس نظم تحكّم">Control Systems Engineer</span><small>ELKO EP</small></span><span class="rows__value rows__date" data-ar="أكتوبر 2025 – سبتمبر 2026">Oct 2025 – Sep 2026</span><p data-ar="تولّى نظام PSK Gate من النموذج الأولي حتى تسليم 12 وحدة. ونفّذ أربعة مشاريع أتمتة: نظامين للمنازل الذكية في فلل وشقق، ولوحات تحكّم في مضخات لمحطة مياه، ونظم تحكّم لمصانع. وفي أعمال المصانع، راجع التصميمات المعتمدة وشغّلها في الموقع بالتعاون مع مهندس الموقع.">Owned the PSK Gate System from prototype to 12 delivered units. Delivered four automation projects: two smart-home systems for villas and apartments, pump control panels for a water station, and factory control systems. On the factory work, reviewed the approved designs and commissioned them on site with the site engineer.</p><p class="tags"><span data-ar="تصميم الدوائر المطبوعة">PCB design</span><span data-ar="العزل بالمزدوج الضوئي">Optocoupler isolation</span><span>Raspberry Pi</span><span data-ar="التشغيل في الموقع">Commissioning</span></p></li></ul></div></div>
+          <div class="span-6 start-7"><div class="exp-group stack-4"><h3 data-ar="التعليم">Education</h3><ul class="rows"><li><span class="rows__name"><span data-ar="ماجستير هندسة الميكاترونكس">M.Sc. Mechatronics Engineering</span><small data-ar="جامعة عين شمس، القاهرة">Ain Shams University, Cairo</small></span><span class="rows__value rows__date" data-ar="2025 – نوفمبر 2027 (متوقع)">2025 – Nov 2027 (expected)</span><p data-ar="المعدل التراكمي 3.65 من 4.0. موضوع الرسالة: تصميم والتحقق من دائرة أمامية تناظرية متكاملة دقيقة لقياس التيار وعزم الدوران في نظم المحرّكات الروبوتية.">GPA 3.65/4.0. Thesis: Design and Verification of a Precision Analog Front-End IC for Current and Torque Sensing in Robotic Actuator Systems.</p><p class="tags"><span data-ar="تصميم الدوائر المتكاملة التناظرية">Analog IC design</span><span data-ar="الاستشعار">Sensing</span></p></li><li><span class="rows__name"><span data-ar="بكالوريوس هندسة الميكاترونكس">B.Sc. Mechatronics Engineering</span><small data-ar="المعهد التكنولوجي العالي">Higher Technological Institute</small></span><span class="rows__value rows__date" data-ar="مايو 2019 – يناير 2024">May 2019 – Jan 2024</span><p data-ar="المعدل التراكمي 3.71 من 4.0 (92.75%، امتياز). مشروع التخرج: هيكل خارجي مساعد للأطراف السفلية، قاد فيه فريقًا من 6 أفراد. التقدير: امتياز.">GPA 3.71/4.0 (92.75%, Excellent). Graduation project: an assistive lower-limb exoskeleton, led a team of 6. Grade: Excellent.</p><p class="tags"><span data-ar="الميكاترونكس">Mechatronics</span><span>RISC-V</span><span data-ar="التحكم في المحرّكات">Motor control</span></p></li></ul></div></div>
+        </div>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6"><div class="exp-group stack-4"><h3 data-ar="التدريب والتمرين المهني">Technical training and internships</h3><ul class="rows"><li><span class="rows__name"><span data-ar="مسار مهندس تصميم إلكترونيات">Electronics Design Engineer Track</span><small>NTI</small></span><span class="rows__value rows__date" data-ar="يوليو 2026 – أكتوبر 2026">Jul 2026 – Oct 2026</span><p data-ar="SMPS وEMC وDFM.">SMPS, EMC and DFM.</p><p class="tags"><span>SMPS</span><span>EMC</span><span>DFM</span></p></li><li><span class="rows__name"><span data-ar="مسار التصميم القائم على النماذج">Model-Based Design Track</span><small>OS Academy</small></span><span class="rows__value rows__date" data-ar="مايو 2026 – أكتوبر 2026">May 2026 – Oct 2026</span><p data-ar="مشروع ختامي: نظام إدارة بطارية (BMS).">BMS capstone.</p><p class="tags"><span>Simulink</span><span>BMS</span></p></li><li><span class="rows__name"><span data-ar="متدرّب SCADA">SCADA Intern</span><small>HA Consulting Group</small></span><span class="rows__value rows__date" data-ar="سبتمبر 2025 – نوفمبر 2025">Sep 2025 – Nov 2025</span><p class="tags"><span>SCADA</span></p></li><li><span class="rows__name"><span data-ar="متدرّب نظم مدمجة">Embedded Systems Intern</span><small data-ar="معهد تكنولوجيا المعلومات (ITI)">Information Technology Institute (ITI)</small></span><span class="rows__value rows__date" data-ar="أغسطس 2023 – سبتمبر 2023">Aug 2023 – Sep 2023</span><p class="tags"><span data-ar="النظم المدمجة">Embedded systems</span></p></li><li><span class="rows__name"><span data-ar="متدرّب نظم مدمجة">Embedded Systems Intern</span><small>Professional Company</small></span><span class="rows__value rows__date" data-ar="مايو 2023 – يوليو 2023">May 2023 – Jul 2023</span><p class="tags"><span data-ar="النظم المدمجة">Embedded systems</span></p></li></ul></div></div>
+        <div class="span-6 start-7 exp-photo"><img src="images/projects/solar-simulink.webp" alt="" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="hire" aria-labelledby="hire-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6 stack-5">
+        <div class="section-head"><h2 id="hire-h" data-ar="أرسل رسالة سريعة">Send a quick message</h2><p data-ar="طلبات المشاريع والتوظيف تُرسل عبر نموذج الطلب الكامل، حتى تصلني التفاصيل اللازمة للرد عليك بشكل صحيح.">Project and hiring requests go through the full request form, so I get the details I need to reply properly.</p></div>
+        <div class="btn-row"><a class="link" href="mailto:eng.ae.hesham@gmail.com" data-ar="راسلني بالبريد">Email me</a></div>
+      <div class="hire__form">
+        <form class="form" data-quick data-endpoint="" action="mailto:eng.ae.hesham@gmail.com" method="post" enctype="text/plain" novalidate aria-label="Quick message" aria-label="Quick message" data-ar-aria-label="رسالة سريعة">
+          <div class="field"><label for="q-topic" data-ar="موضوع رسالتي">I am writing about</label>
+            <select id="q-topic" name="Topic"><option value="question" data-ar="استفسار" selected>A question</option><option value="project" data-ar="مشروع أو عرض سعر">A project or quote</option><option value="hiring" data-ar="توظيفي (وظيفة أو عقد)">Hiring me (job or contract)</option><option value="other" data-ar="موضوع آخر">Something else</option></select></div>
+          <div class="notice" id="q-notice" role="status" hidden><p></p><a class="btn btn--secondary btn--sm" href="contact.html" data-ar="فتح نموذج الطلب">Open the request form</a></div>
+          <div class="field-row">
+            <div class="field"><label for="q-name" data-ar="الاسم">Name</label><input id="q-name" name="Name" type="text" autocomplete="name" required aria-describedby="q-name-e"><p class="field__error" id="q-name-e" hidden data-ar="أدخل اسمك.">Enter your name.</p></div>
+            <div class="field"><label for="q-email" data-ar="البريد الإلكتروني">Email</label><input id="q-email" name="Email" type="email" autocomplete="email" inputmode="email" required aria-describedby="q-email-e"><p class="field__error" id="q-email-e" hidden data-ar="أدخل بريدًا إلكترونيًا صحيحًا، مثل name@company.com.">Enter a valid email address, like name@company.com.</p></div>
+          </div>
+          <div class="field"><label for="q-message" data-ar="الرسالة">Message</label><textarea id="q-message" name="Message" rows="4" required aria-describedby="q-message-e"></textarea><p class="field__error" id="q-message-e" hidden data-ar="اكتب رسالة قصيرة.">Write a short message.</p></div>
+          <div class="trap" aria-hidden="true"><label for="q-website">Website</label><input id="q-website" name="botcheck" type="text" tabindex="-1" autocomplete="off"></div>
+          <div class="btn-row"><button class="btn btn--primary" type="submit" data-ar="إرسال الرسالة">Send message</button></div>
+          <p class="form__status" role="status" data-form-status></p>
+        </form>
+        <div class="form__done" hidden role="status"><h3 data-ar="تم إرسال الرسالة.">Message sent.</h3><p data-done-text></p><button class="btn btn--secondary" type="button" data-again data-ar="إرسال رسالة أخرى">Send another message</button></div>
+      </div>
+      </div>
+      <div class="span-6 start-7 frame frame--photo frame--fill hire__photo"><img class="frame__img" src="images/projects/fan-pcb-3d.webp" alt="3D render of the temperature-controlled fan board" loading="lazy"></div>
+    </div>
+  </section>
+</main>
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h" data-ar="لديك فكرة؟ لنحوّلها إلى واقع.">Have an idea? Let's build it.</h2>
+        <p class="t-lead" data-ar="سواء احتجت إلى لوحة مطبوعة مخصّصة أو حل إلكتروني متكامل أو نظام مدمج، دعنا نبحث معًا كيف نُخرج مشروعك إلى النور.">Whether you need a custom PCB, a complete electronics solution, or an embedded system, let's discuss how we can bring your project to life.</p>
+      </div>
+      <a class="btn btn--primary btn--xl" href="contact.html">Start a project<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><img class="logo-mark" src="favicon.svg" alt="" width="28" height="28"><span data-ar="عبدالرحمن هشام">Abdelrahman Hesham</span></a>
+          <p class="footer__lede" data-ar="القاهرة، مصر">Cairo, Egypt</p>
+        </div>
+        <div class="span-2 footer__col"><h3 data-ar="الصفحات">Pages</h3><ul><li><a href="#about" data-ar="نبذة">About</a></li><li><a href="#projects" data-ar="الأعمال">Projects</a></li><li><a href="#process" data-ar="منهجية العمل">Process</a></li><li><a href="#services" data-ar="الخدمات">Services</a></li><li><a href="#experience" data-ar="الخبرات">Experience</a></li></ul></div>
+        <div class="span-2 footer__col"><h3 data-ar="تواصل معي">Contact</h3><ul><li><a href="#hire" data-ar="تواصل معي">Contact</a></li><li><a href="contact.html" data-ar="نموذج الطلب">Request Form</a></li><li><a href="mailto:eng.ae.hesham@gmail.com" data-ar="البريد الإلكتروني">Email</a></li><li><a href="Abdelrahman_Hesham_CV.pdf" data-ar="تحميل سيرتي الذاتية">Download My CV</a></li></ul></div>
+        <div class="span-2 footer__col"><h3 data-ar="الروابط">Links</h3><ul><li><a href="https://www.linkedin.com/in/ae-hesham" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/ae-hesham" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Tools</h3><p class="t-small muted">Product names and logos are trademarks of their owners.</p></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 <span data-ar="عبدالرحمن هشام أحمد عبدالعزيز">Abdelrahman Hesham Ahmed Abdelaziz</span></span>
+        <a class="link" href="#top" data-ar="العودة إلى الأعلى">Back to Top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions"><a class="btn btn--primary" href="contact.html">Start a project</a></nav>
+<script type="module" src="assets/site.js"></script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
 </body>
 </html>

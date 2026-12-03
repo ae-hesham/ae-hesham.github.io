@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ae-hesham.github.io/</loc></url>
+  <url><loc>https://ae-hesham.github.io/contact.html</loc></url>
+  <url><loc>https://ae-hesham.github.io/project/psk-gate-system.html</loc></url>
+  <url><loc>https://ae-hesham.github.io/project/solar-tracker.html</loc></url>
+  <url><loc>https://ae-hesham.github.io/project/fan-pcb.html</loc></url>
+  <url><loc>https://ae-hesham.github.io/project/core-328pb.html</loc></url>
+  <url><loc>https://ae-hesham.github.io/project/power-supply-7-output.html</loc></url>
+  <url><loc>https://ae-hesham.github.io/project/h-bridge-driver.html</loc></url>
+  <url><loc>https://ae-hesham.github.io/project/exoskeleton.html</loc></url>
 </urlset>
